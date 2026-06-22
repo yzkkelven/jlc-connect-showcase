@@ -1,0 +1,12 @@
+COMO ADICIONAR OS PRINTS DO APP (repositório vitrine)
+======================================================
+
+1. Use os MESMOS prints do app que você vai usar no portfólio.
+2. Renomeie para:  tela-1.png, tela-2.png, tela-3.png, tela-4.png  (.png ou .jpg)
+3. Copie para dentro desta pasta (images/).
+4. Me avise que eu publico (commit + push).
+
+Obs: as mesmas imagens servem para o portfólio (yzkkelven.github.io) e para este repositório.
+Quando você me mandar os prints, eu coloco nos DOIS lugares de uma vez.
+
+Evite mostrar dados reais (nomes, CPF, valores). Borre se necessário.

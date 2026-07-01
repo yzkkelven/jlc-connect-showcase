@@ -40,16 +40,15 @@ experiência simples, rápida e que funcione mesmo com conexão instável.
 
 ## 📸 Telas do aplicativo
 
-<!-- As imagens da pasta images/ aparecem aqui. -->
-
 <p align="center">
-  <img src="images/tela-1.png" width="220" alt="Tela 1" />
-  <img src="images/tela-2.png" width="220" alt="Tela 2" />
-  <img src="images/tela-3.png" width="220" alt="Tela 3" />
-  <img src="images/tela-4.png" width="220" alt="Tela 4" />
+  <img src="images/tela-1.jpg" width="180" alt="Tela de login" />
+  <img src="images/tela-2.jpg" width="180" alt="Painel / bater ponto" />
+  <img src="images/tela-3.jpg" width="180" alt="Holerites" />
+  <img src="images/tela-4.jpg" width="180" alt="Frequência" />
+  <img src="images/tela-5.jpg" width="180" alt="Atestados" />
 </p>
 
-> *As imagens serão adicionadas em breve.*
+<p align="center"><sub>Login · Painel (bater ponto) · Holerites · Frequência · Atestados</sub></p>
 
 ## 👤 Autor
 
